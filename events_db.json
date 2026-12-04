@@ -339,56 +339,6 @@
     "first_seen": "2026-10-16",
     "last_seen": "2026-10-19"
   },
-  "b22eb54048addc25d1aaf11f97cb5096": {
-    "title": "Tschief liest aus „Und es wird trotzdem wieder Sommer werden“",
-    "date_start": "2026-12-02",
-    "date_end": null,
-    "location": "Museum fuer Sepulkralkultur, Kassel",
-    "description": "Sebastian Becker („Tschief“) liest aus seinem Debütroman über den Tod seines Vaters, Erschütterung, Sprachlosigkeit und Liebe.",
-    "url": "https://www.sepulkralmuseum.de/veranstaltungen/",
-    "first_seen": "2026-10-19",
-    "last_seen": "2026-11-23"
-  },
-  "efd99c1493f3ef3ddde4b9399fc388b4": {
-    "title": "Kintsugi-Workshop mit Julia Domke",
-    "date_start": "2026-12-02",
-    "date_end": null,
-    "location": "Museum für Sepulkralkultur, Kassel",
-    "description": "Ein Workshop zur japanischen Kintsugi-Reparaturkunst und wie diese Philosophie bei der eigenen Trauerverarbeitung helfen kann.",
-    "url": "https://www.sepulkralmuseum.de/veranstaltungen/",
-    "first_seen": "2026-11-02",
-    "last_seen": "2026-11-16"
-  },
-  "7f26682599109e43c39df0e58794170d": {
-    "title": "ZuhörZeit in Ohlsdorf",
-    "date_start": "2026-12-02",
-    "date_end": null,
-    "location": "KapelleDREI, Parkfriedhof Ohlsdorf, Hamburg",
-    "description": "Ein Gesprächs- und Zuhörangebot in der KapelleDREI auf dem Ohlsdorfer Friedhof.",
-    "url": "https://www.friedhof-hamburg.de/besucher/veranstaltungen/",
-    "first_seen": "2026-11-16",
-    "last_seen": "2026-11-23"
-  },
-  "040c49cabb5e352893354eefcfc0c6dd": {
-    "title": "Aufwind an KapelleDREI - Hamburgs Chor für trauernde Menschen",
-    "date_start": "2026-12-02",
-    "date_end": null,
-    "location": "KapelleDREI, Parkfriedhof Ohlsdorf, Hamburg",
-    "description": "Chorangebot für trauernde Menschen sowie Personen, die mit Trauer durch Verlusterfahrungen zu tun haben.",
-    "url": "https://www.friedhof-hamburg.de/besucher/veranstaltungen/",
-    "first_seen": "2026-11-16",
-    "last_seen": "2026-11-23"
-  },
-  "1a78cc2014fe43f6c5febab0872083ef": {
-    "title": "Die Kunst des Abschiednehmens: Lesung mit Charlotte Wiedemann",
-    "date_start": "2026-12-02",
-    "date_end": null,
-    "location": "Julius Grieneisen Haus, Berlin",
-    "description": "Eine Lesung mit der Autorin Charlotte Wiedemann über das Abschiednehmen und das Sprechen über den Tod.",
-    "url": "https://www.grieneisen.de/aktuelles",
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23"
-  },
   "8e3c90877c919f1a742ea88c192a0e48": {
     "title": "Hauptfriedhof Frankfurt – Gräber erzählen Geschichte",
     "date_start": "2027-01-30",
@@ -697,26 +647,6 @@
     "description": "Führung über den Südwestkirchhof Stahnsdorf mit Olaf Ihlefeldt.",
     "url": "https://www.meinkiez-meinfriedhof.berlin.de/veranstaltungen",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23"
-  },
-  "e63b584e457976ddd4a6fd6445d8dbc3": {
-    "title": "Das letzte Wort – Hamburgs neue Lesereihe: Vom Lichter anzünden und auslöschen",
-    "date_start": "2026-12-01",
-    "date_end": null,
-    "location": "KapelleDREI, Parkfriedhof Ohlsdorf, Hamburg",
-    "description": "Premiere der neuen Lesereihe unter dem Titel „Vom Lichter anzünden und auslöschen – Gespräche und Texte über Leben & Tod mit Brot“.",
-    "url": "https://www.friedhof-hamburg.de/besucher/veranstaltungen/",
-    "first_seen": "2026-11-13",
-    "last_seen": "2026-11-23"
-  },
-  "f1e8a65163d3fd376d8384c1d799e2b4": {
-    "title": "Silent Book Club mit der Bücherhalle Bramfeld",
-    "date_start": "2026-12-01",
-    "date_end": null,
-    "location": "KapelleDREI, Parkfriedhof Ohlsdorf, Hamburg",
-    "description": "Gemeinsames lesebegeistertes Beisammensein im Silent Book Club in der KapelleDREI in Kooperation mit der Bücherhalle Bramfeld.",
-    "url": "https://www.friedhof-hamburg.de/besucher/veranstaltungen/",
-    "first_seen": "2026-11-16",
     "last_seen": "2026-11-23"
   },
   "c54d86775b8fad243b5cccd5d07914e2": {
@@ -1139,16 +1069,6 @@
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
   },
-  "5fd9a4f35046d544dd7fb4f4814c6708": {
-    "title": "Digitaler Workshop zum Lernort Friedhof",
-    "date_start": "2026-11-30",
-    "date_end": null,
-    "location": "Online",
-    "description": "Online-Workshop des Kuratoriums Immaterielles Erbe Friedhofskultur zur Bildungsarbeit auf Friedhöfen.",
-    "url": "https://www.meinkiez-meinfriedhof.berlin.de/veranstaltungen",
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23"
-  },
   "35b15cb5625fe33c8294c3e96d48d087": {
     "title": "Zum Internationalen Frauentag: Führung zu den Grabstätten bedeutender Frauen",
     "date_start": "2027-03-08",
@@ -1249,26 +1169,6 @@
     "first_seen": "2026-08-26",
     "last_seen": "2026-11-23"
   },
-  "2ae0ce199373e128b4a8ccc50f02592e": {
-    "title": "Verwaist! Klosterauszeit für Mütter und Väter, deren einziges Kind gestorben ist",
-    "date_start": "2026-11-30",
-    "date_end": "2026-12-02",
-    "location": "Kloster Bernried am Starnberger See",
-    "description": "Heilsame Tage im Kloster Bernried für Mütter und Väter, die ihr einziges Kind verloren haben.",
-    "url": "https://blauerfalter.de/termine",
-    "first_seen": "2026-08-26",
-    "last_seen": "2026-09-18"
-  },
-  "1b3d04f7ec5a42503ffaa8080694288d": {
-    "title": "Kintsugi-Workshop mit Julia Domke",
-    "date_start": "2026-10-28",
-    "date_end": "2026-12-02",
-    "location": "Museum für Sepulkralkultur, Kassel",
-    "description": "Teilnehmende erlernen die japanische Methode des Reparierens von zerbrochenem Porzellan und erforschen, wie diese Philosophie in der Trauer helfen kann.",
-    "url": "https://www.sepulkralmuseum.de/veranstaltungen/",
-    "first_seen": "2026-09-25",
-    "last_seen": "2026-10-26"
-  },
   "574525904b81169c9be38b89508820d2": {
     "title": "Yoga und Qi Gong fuer Trauernde im Kloster Bernried",
     "date_start": "2027-03-08",
@@ -1339,16 +1239,6 @@
     "first_seen": "2026-08-26",
     "last_seen": "2026-08-26"
   },
-  "1c9f5894b2e37aa0c839a523718c6125": {
-    "title": "Ausstellung «Auf immer und ewig» auf dem Wolfgottesacker",
-    "date_start": "2026-08-01",
-    "date_end": "2026-11-30",
-    "location": "Friedhof Wolfgottesacker, Basel",
-    "description": "Die Ausstellung «Auf immer und ewig» der Stadtgärtnerei Basel befasst sich mit Friedhofs- und Gedenkkultur auf dem Friedhof Wolfgottesacker.",
-    "url": "https://www.stadtgaertnerei.bs.ch/friedhoefe/veranstaltungen.html",
-    "first_seen": "2026-08-25",
-    "last_seen": "2026-11-16"
-  },
   "69452846597d52c019ad1ee2af153a6b": {
     "title": "Kurs: Ambulante ehrenamtliche Sterbebegleitung",
     "date_start": "2027-01-25",
@@ -1367,7 +1257,7 @@
     "description": "Sonderausstellung zu Ritualen und gesellschaftlichem Umgang mit Sterben und Trauer. Leitobjekt ist ein historischer Leichenwagen aus Fürholz, inszeniert als Leichenzug. Drei Kapitel: Sterben, Tod zwischen Diesseits und Jenseits, Trauer. Dazu eine zweite Ebene mit zeitgenössischen künstlerischen Positionen der Leir Foundation.",
     "url": "https://www.freilichtmuseum.de/angebote/sa-finsterau/jetzt-gehts-dahi-sterben-tod-und-trauer/",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-11-30"
+    "last_seen": "2026-12-04"
   },
   "94c4b6e9b9d08862970fa3ba143ba24a": {
     "title": "Verwaist! Klosterauszeit für Mütter und Väter, deren einziges Kind gestorben ist",
