@@ -49,66 +49,6 @@
     "first_seen": "2026-08-25",
     "last_seen": "2026-11-23"
   },
-  "47da4e3dd8b1210c1d7fe0a79607bbee": {
-    "title": "Die heilige Barbara und andere bemerkenswerte Menschen. Weihnachtliche Führung am St. Barbara Friedhof",
-    "date_start": "2026-12-06",
-    "date_end": null,
-    "location": "St. Barbara Friedhof, Haupteingang, Friedhofstraße 1, Linz",
-    "description": "Weihnachtliche Friedhofsführung über die Schutzpatronin der Sterbenden, die heilige Barbara, sowie Grabstätten bemerkenswerter Persönlichkeiten auf dem St. Barbara Friedhof.",
-    "url": "https://www.barbarafriedhof.at/service-info/aktuelles/rueckblick/kulturgeschichtliche-friedhofsfuehrungen-2026",
-    "first_seen": "2026-08-26",
-    "last_seen": "2026-11-20"
-  },
-  "c19a38e4dc7838f18ab8389e25ac4efc": {
-    "title": "Trauerraum",
-    "date_start": "2026-12-06",
-    "date_end": null,
-    "location": "Kiezkapelle, Berlin",
-    "description": "Raumangebot für Trauernde in der Kiezkapelle, präsentiert von Beyond Death.",
-    "url": "https://www.meinkiez-meinfriedhof.berlin.de/veranstaltungen",
-    "first_seen": "2026-10-09",
-    "last_seen": "2026-11-23"
-  },
-  "8ebec1f0b06d24f2f45693a78f074241": {
-    "title": "Friedhofsführung: Die heilige Barbara und andere bemerkenswerte Menschen",
-    "date_start": "2026-12-06",
-    "date_end": null,
-    "location": "St. Barbara Friedhof, Linz",
-    "description": "Weihnachtliche Führung auf dem Friedhof zur Schutzpatronin der Sterbenden und zu Grabstätten bedeutender Persönlichkeiten.",
-    "url": "https://www.barbarafriedhof.at/service-info/aktuelles/rueckblick/kulturgeschichtliche-friedhofsfuehrungen-2026",
-    "first_seen": "2026-10-12",
-    "last_seen": "2026-10-12"
-  },
-  "97cfe5957d9d4a6bdaac5f5621e4030b": {
-    "title": "Das Erwachen des Osiris – Vegetation und Wiedergeburt im Alten Ägypten",
-    "date_start": "2026-12-06",
-    "date_end": null,
-    "location": "Haus Bastian – Zentrum für kulturelle Bildung, Museumsinsel Berlin, Neues Museum",
-    "description": "Familienworkshop über den ägyptischen Totengott Osiris, Mythologie sowie Konzepte von Vegetation und Wiedergeburt im Alten Ägypten.",
-    "url": "https://www.smb.museum/museen-einrichtungen/aegyptisches-museum-und-papyrussammlung/veranstaltungen/",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-11-23"
-  },
-  "2848611638cc4f93ba0511d35fe6f02f": {
-    "title": "Sunday Morning Flow",
-    "date_start": "2026-12-06",
-    "date_end": null,
-    "location": "KapelleDREI, Parkfriedhof Ohlsdorf, Hamburg",
-    "description": "Workshop und Aktivität am Sonntagmorgen in der KapelleDREI auf dem Parkfriedhof Ohlsdorf.",
-    "url": "https://www.friedhof-hamburg.de/besucher/veranstaltungen/",
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-11-23"
-  },
-  "d07328ab2f259889132dab6b44938ac6": {
-    "title": "Die heilige Barbara und andere bemerkenswerte Menschen – Weihnachtliche Führung",
-    "date_start": "2026-12-06",
-    "date_end": null,
-    "location": "St. Barbara Friedhof, Linz",
-    "description": "Kulturgeschichtliche Friedhofsführung am St. Barbara Friedhof über die Schutzpatronin der Sterbenden sowie bedeutende Grabstätten.",
-    "url": "https://www.barbarafriedhof.at/service-info/aktuelles/rueckblick/kulturgeschichtliche-friedhofsfuehrungen-2026",
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23"
-  },
   "b7b873d448d22ee984cab1aef66a57b8": {
     "title": "Online-Trauergruppe für Verwaiste Eltern Herzverbunden",
     "date_start": "2026-12-07",
@@ -607,56 +547,6 @@
     "description": "Ein öffentlicher Rundgang über den Jüdischen Friedhof Berlin-Weißensee zu den Grabstätten bedeutender Berliner Persönlichkeiten sowie zur Geschichte der Begräbnisstätte.",
     "url": "https://jewish-cemetery-weissensee.org/entdecken/fuehrungen/",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-11-23"
-  },
-  "1197f13a6c6a262339ac97a357e0ed35": {
-    "title": "Winterlicher Friedhofsspaziergang über den Südwestkirchhof (11:00 Uhr)",
-    "date_start": "2026-12-05",
-    "date_end": null,
-    "location": "Südwestkirchhof Stahnsdorf",
-    "description": "Winterlicher Rundgang über den Südwestkirchhof Stahnsdorf mit Olaf Ihlefeldt um 14:00 Uhr.",
-    "url": "https://www.meinkiez-meinfriedhof.berlin.de/veranstaltungen",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-11-23"
-  },
-  "853001996f9502c4422c3163337361e2": {
-    "title": "ZuhörZeit in Ohlsdorf",
-    "date_start": "2026-12-05",
-    "date_end": null,
-    "location": "KapelleDREI, Parkfriedhof Ohlsdorf, Hamburg",
-    "description": "Ein Gesprächs- und Zuhörangebot in der KapelleDREI auf dem Ohlsdorfer Friedhof.",
-    "url": "https://www.ohlsdorf-derpark.de/termine-ohlsdorf/",
-    "first_seen": "2026-11-16",
-    "last_seen": "2026-11-23"
-  },
-  "0ee1b311eae2f3acdd49da615e9a0a57": {
-    "title": "Christmas Gospel von The Golden Harmonies Voices",
-    "date_start": "2026-12-05",
-    "date_end": null,
-    "location": "Fritz-Schumacher-Halle, Parkfriedhof Ohlsdorf, Hamburg",
-    "description": "Ein Weihnachts-Gospel-Abend voller Lieder und festlicher Stimmung mit The Golden Harmonies Voices in der historischen Fritz-Schumacher-Halle.",
-    "url": "https://www.friedhof-hamburg.de/besucher/veranstaltungen/",
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-11-23"
-  },
-  "99dc414cfa843cc9264d742d33488dd2": {
-    "title": "Winterlicher Friedhofsspaziergang über den Südwestkirchhof (Nachmittag)",
-    "date_start": "2026-12-05",
-    "date_end": null,
-    "location": "Südwestkirchhof Stahnsdorf",
-    "description": "Führung über den Südwestkirchhof Stahnsdorf mit Olaf Ihlefeldt.",
-    "url": "https://www.meinkiez-meinfriedhof.berlin.de/veranstaltungen",
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23"
-  },
-  "c54d86775b8fad243b5cccd5d07914e2": {
-    "title": "älter & besser KapelleDREI",
-    "date_start": "2026-12-04",
-    "date_end": null,
-    "location": "KapelleDREI, Parkfriedhof Ohlsdorf, Hamburg",
-    "description": "Treffen des Chors für den Ohlsdorfer Parkfriedhof in der KapelleDREI.",
-    "url": "https://www.friedhof-hamburg.de/besucher/veranstaltungen/",
-    "first_seen": "2026-11-16",
     "last_seen": "2026-11-23"
   },
   "f1778b6e1f5dd3e9775087f1ffbdb270": {
@@ -1257,7 +1147,7 @@
     "description": "Sonderausstellung zu Ritualen und gesellschaftlichem Umgang mit Sterben und Trauer. Leitobjekt ist ein historischer Leichenwagen aus Fürholz, inszeniert als Leichenzug. Drei Kapitel: Sterben, Tod zwischen Diesseits und Jenseits, Trauer. Dazu eine zweite Ebene mit zeitgenössischen künstlerischen Positionen der Leir Foundation.",
     "url": "https://www.freilichtmuseum.de/angebote/sa-finsterau/jetzt-gehts-dahi-sterben-tod-und-trauer/",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-07"
   },
   "94c4b6e9b9d08862970fa3ba143ba24a": {
     "title": "Verwaist! Klosterauszeit für Mütter und Väter, deren einziges Kind gestorben ist",
