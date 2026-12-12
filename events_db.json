@@ -49,26 +49,6 @@
     "first_seen": "2026-08-25",
     "last_seen": "2026-11-23"
   },
-  "b7b873d448d22ee984cab1aef66a57b8": {
-    "title": "Online-Trauergruppe für Verwaiste Eltern Herzverbunden",
-    "date_start": "2026-12-07",
-    "date_end": null,
-    "location": "Online",
-    "description": "Online-Treffen für verwaiste Eltern zum Austausch und zur gegenseitigen Unterstützung in der Trauer.",
-    "url": "https://blauerfalter.de/termine",
-    "first_seen": "2026-08-30",
-    "last_seen": "2026-11-23"
-  },
-  "1d7f540a68555dce20b658f277d2edb8": {
-    "title": "Trauerraum",
-    "date_start": "2026-12-07",
-    "date_end": null,
-    "location": "Kiezkapelle, Berlin",
-    "description": "Raumangebot für Trauernde in der Kiezkapelle, präsentiert von Beyond Death.",
-    "url": "https://www.meinkiez-meinfriedhof.berlin.de/veranstaltungen",
-    "first_seen": "2026-10-09",
-    "last_seen": "2026-11-23"
-  },
   "e7028536ad7714fdf054f9fe45c71214": {
     "title": "Stadtspaziergang: Jüdischer Friedhof",
     "date_start": "2026-12-13",
@@ -208,46 +188,6 @@
     "url": "https://bremen.volksbund.de/aktuell/termine",
     "first_seen": "2026-11-13",
     "last_seen": "2026-11-13"
-  },
-  "96f1c6795d29a783af204cbc8b448165": {
-    "title": "Öffentlicher Rundgang durch das Alte Krematorium Sihlfeld: Mysteriöses Zürich: das Alte Krematorium – ein Gebäude voller Geschichte(n)",
-    "date_start": "2026-12-08",
-    "date_end": null,
-    "location": "Altes Krematorium Sihlfeld D, Albisriederstrasse 51, 8003 Zürich",
-    "description": "Ein architektonischer und historischer Rundgang durch nicht öffentlich zugängliche Bereiche des Alten Krematoriums, einschließlich der alten Verbrennungsöfen sowie einer Sammlung von Grabsteinen, Grabschmuck und Urnen.",
-    "url": "https://www.stadt-zuerich.ch/friedhofforum/de/veranstaltungen/oeffentliche-rundgaenge-altes-krematorium.html",
-    "first_seen": "2026-10-02",
-    "last_seen": "2026-11-23"
-  },
-  "497732b4170817735bd99f17c06654cb": {
-    "title": "Öffentlicher Rundgang: Mysteriöses Zürich – das Alte Krematorium",
-    "date_start": "2026-12-08",
-    "date_end": null,
-    "location": "Altes Krematorium Sihlfeld, Zürich",
-    "description": "Rundgang durch das Alte Krematorium Sihlfeld, seine Räumlichkeiten und die Sammlung historischer Grabmale, Urnen und Wandornamente.",
-    "url": "https://www.stadt-zuerich.ch/friedhofforum/de/veranstaltungen/oeffentliche-rundgaenge-altes-krematorium.html",
-    "first_seen": "2026-10-12",
-    "last_seen": "2026-10-12"
-  },
-  "d86d9a898dc5c821d9410a37bce58f5b": {
-    "title": "Vergiss-mein-nicht-Gottesdienst",
-    "date_start": "2026-12-08",
-    "date_end": null,
-    "location": "Marienkirche am Naumburger Dom, Domplatz 16/17, 06618 Naumburg (Saale)",
-    "description": "Gottesdienst in der Marienkirche am Naumburger Dom mit Raum für Besinnung und Totengedenken.",
-    "url": "https://www.naumburger-dom.de/",
-    "first_seen": "2026-11-06",
-    "last_seen": "2026-11-06"
-  },
-  "a6c2d97748df2161bcece8c23bc6452e": {
-    "title": "Trauergruppe für Eltern von verstorbenen Jugendlichen und Erwachsenen",
-    "date_start": "2026-12-08",
-    "date_end": null,
-    "location": "Julius Grieneisen Haus, Berlin",
-    "description": "Ein Trauergruppe-Treffen speziell für Eltern, die ein jugendliches oder erwachsenes Kind verloren haben.",
-    "url": "https://www.grieneisen.de/aktuelles",
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23"
   },
   "c5ab9ba9ba67aabd6b22398d9387c1b1": {
     "title": "Fokus Ausstellung 1: Gallus und sein Grab",
@@ -459,36 +399,6 @@
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
   },
-  "76700870aaedb2a5d4e38e86529ae64f": {
-    "title": "Nikolausführung: Wohin mit dem Hund?",
-    "date_start": "2026-12-09",
-    "date_end": null,
-    "location": "Museum fuer Sepulkralkultur, Kassel",
-    "description": "Führung mit Kuratorin Tatjana Ahle-Rosental durch die Sonderausstellung zum Umgang mit verstorbenen Heimtieren.",
-    "url": "https://www.sepulkralmuseum.de/veranstaltungen/",
-    "first_seen": "2026-11-06",
-    "last_seen": "2026-11-23"
-  },
-  "3977b5baae99484c608e7c986d50b0fc": {
-    "title": "ZuhörZeit in Ohlsdorf",
-    "date_start": "2026-12-09",
-    "date_end": null,
-    "location": "KapelleDREI, Parkfriedhof Ohlsdorf, Hamburg",
-    "description": "Projekt „ZuhörZeit“ in der KapelleDREI auf dem Parkfriedhof Ohlsdorf.",
-    "url": "https://www.ohlsdorf-derpark.de/termine-ohlsdorf/",
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-11-23"
-  },
-  "eebc53d3f29be850a0636137ca01668f": {
-    "title": "Aufwind an KapelleDREI - Hamburgs Chor für trauernde Menschen",
-    "date_start": "2026-12-09",
-    "date_end": null,
-    "location": "KapelleDREI, Parkfriedhof Ohlsdorf, Hamburg",
-    "description": "Chorprobe und Gemeinschaft für Trauernde sowie Menschen mit Verlusterfahrungen.",
-    "url": "https://www.friedhof-hamburg.de/besucher/veranstaltungen/",
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23"
-  },
   "96f36531c39b2b9cbfd02c2239068936": {
     "title": "Sonderführung: Tier-Darstellungen in der Fürstengrablege im Münster",
     "date_start": "2026-12-12",
@@ -547,36 +457,6 @@
     "description": "Ein öffentlicher Rundgang über den Jüdischen Friedhof Berlin-Weißensee zu den Grabstätten bedeutender Berliner Persönlichkeiten sowie zur Geschichte der Begräbnisstätte.",
     "url": "https://jewish-cemetery-weissensee.org/entdecken/fuehrungen/",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-11-23"
-  },
-  "f1778b6e1f5dd3e9775087f1ffbdb270": {
-    "title": "Unter der Landschaft des Holocaust: Räume jüdischer Flüchtlinge in Osteuropa",
-    "date_start": "2026-12-10",
-    "date_end": null,
-    "location": "Auditorium OVK, Maiselova 15, Prag",
-    "description": "Vortragsveranstaltung über die Räume jüdischer Flüchtlinge in Osteuropa während des Holocausts.",
-    "url": "https://www.jewishmuseum.cz/en/info/visit/",
-    "first_seen": "2026-11-16",
-    "last_seen": "2026-11-16"
-  },
-  "3f05ccd61bd14c3d386ece5d1b1ce076": {
-    "title": "Vortrag: Unter der Landschaft des Holocaust – Jüdische Zufluchtsräume",
-    "date_start": "2026-12-10",
-    "date_end": null,
-    "location": "Auditorium OVK, Maiselova 15, Prag",
-    "description": "Vortrag von Lidia Zessin-Jurek im Jüdischen Museum Prag über jüdische Zufluchtsräume im Kontext der Verfolgung und Gedenkkultur des Holocaust.",
-    "url": "https://www.jewishmuseum.cz/en/info/visit/",
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-11-20"
-  },
-  "aab99ba767268f4dc45e1ec0b1322c7e": {
-    "title": "Lidia Zessin-Jurek – Unter der Holocaust-Landschaft: Jüdische Zufluchtsräume",
-    "date_start": "2026-12-10",
-    "date_end": null,
-    "location": "Auditorium OVK, Prag",
-    "description": "Vortrag von Lidia Zessin-Jurek über jüdische Zufluchtsräume und Erinnerungskultur im Kontext des Holocausts.",
-    "url": "https://www.jewishmuseum.cz/en/info/visit/",
-    "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
   },
   "11e7f00e2bda5b138d437fa0c80fd495": {
@@ -1049,16 +929,6 @@
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-23"
   },
-  "6adff635bb7989b23e1708ef24da7f95": {
-    "title": "Grundkurs \"Achtsamkeitsbasierte Trauerbegleitung\"",
-    "date_start": "2026-12-06",
-    "date_end": "2026-12-11",
-    "location": "Haus Domicilium Weyarn",
-    "description": "Fünftägige Fortbildung zur Qualifizierung als achtsamkeitsbasierte Trauerbegleiterin bzw. Trauerbegleiter.",
-    "url": "https://blauerfalter.de/termine",
-    "first_seen": "2026-08-26",
-    "last_seen": "2026-11-23"
-  },
   "574525904b81169c9be38b89508820d2": {
     "title": "Yoga und Qi Gong fuer Trauernde im Kloster Bernried",
     "date_start": "2027-03-08",
@@ -1147,7 +1017,7 @@
     "description": "Sonderausstellung zu Ritualen und gesellschaftlichem Umgang mit Sterben und Trauer. Leitobjekt ist ein historischer Leichenwagen aus Fürholz, inszeniert als Leichenzug. Drei Kapitel: Sterben, Tod zwischen Diesseits und Jenseits, Trauer. Dazu eine zweite Ebene mit zeitgenössischen künstlerischen Positionen der Leir Foundation.",
     "url": "https://www.freilichtmuseum.de/angebote/sa-finsterau/jetzt-gehts-dahi-sterben-tod-und-trauer/",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-12-07"
+    "last_seen": "2026-12-12"
   },
   "94c4b6e9b9d08862970fa3ba143ba24a": {
     "title": "Verwaist! Klosterauszeit für Mütter und Väter, deren einziges Kind gestorben ist",
@@ -1218,16 +1088,6 @@
     "url": "https://www.ricam-hospiz.de/events/",
     "first_seen": "2026-10-12",
     "last_seen": "2026-11-23"
-  },
-  "31b9b17ffefa2d76cadc567d05e46cdf": {
-    "title": "Online-Trauergruppe für Verwaiste Eltern Herzverbunden",
-    "date_start": "2026-01-05",
-    "date_end": "2026-12-07",
-    "location": "Online",
-    "description": "Regelmäßige Online-Trauergruppe und Austauschmöglichkeit für verwaiste Eltern.",
-    "url": "https://blauerfalter.de/termine",
-    "first_seen": "2026-10-16",
-    "last_seen": "2026-10-16"
   },
   "5c722337ff7687c213627d591f0e2133": {
     "title": "Einkehrtage im Kloster für Trauernde – Greif dir im Leeren die Osterblume",
